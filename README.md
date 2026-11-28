@@ -1,28 +1,36 @@
 # homebrew-tap
 
-Official Homebrew Tap for **FEmacs** and the standalone **Elisp** Lisp runtime (`v0.0.1`).
+Personal Homebrew Tap for FEmacs and related CLI tools.
 
-## Install
+## Formulas
+
+### `elisp` (`v0.0.1`)
+
+Standalone, zero-C-dependency, No-GIL Elisp-compatible CLI and interactive REPL (`elisp eval '(+ 20 22)'`):
+
+```sh
+brew install liuchong/tap/elisp
+```
+
+### `femacs` (`v0.0.1`)
+
+macOS Fe editor CLI launchers (`femacs` and `fe`; requires a built/installed `Fe.app` or `Femacs.app`):
 
 ```sh
 brew install liuchong/tap/femacs
 ```
 
-Or add the tap explicitly:
+Or add the tap once and install either package:
 
 ```sh
 brew tap liuchong/tap
+brew install elisp
 brew install femacs
 ```
-
-Installs three binaries:
-
-- `elisp` — Standalone, zero-C-dependency, No-GIL Elisp-compatible CLI & interactive TTY REPL (`elisp eval '(+ 20 22)'`).
-- `femacs` / `fe` — macOS Fe editor CLI launchers (require a built/installed `Fe.app` or `Femacs.app`).
 
 ## Supported Targets
 
 - macOS Apple Silicon (`aarch64-apple-darwin`) and Intel (`x86_64-apple-darwin`)
 - Linux `aarch64` (`aarch64-unknown-linux-gnu`) and `x86_64` (`x86_64-unknown-linux-gnu`)
 
-See https://femacs.com/ and https://github.com/liuchong/femacs for source code, documentation, and Cargo / npm / shell installers.
+Project site: https://femacs.com/ · Repository: https://github.com/liuchong/femacs
