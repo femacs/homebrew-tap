@@ -1,30 +1,30 @@
 class Femacs < Formula
   desc "Command-line launchers (femacs, fe) for the Fe editor on macOS"
   homepage "https://femacs.com/"
-  version "0.0.2"
+  version "0.0.3"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/liuchong/femacs/releases/download/v0.0.2/femacs-v0.0.2-aarch64-apple-darwin.tar.gz"
-      sha256 "a0e9978b824b7ec01ca11b0bb38f500ad7e256fa560c9ceac46fb36bda59b0b5"
+      url "https://github.com/liuchong/femacs/releases/download/v0.0.3/femacs-v0.0.3-aarch64-apple-darwin.tar.gz"
+      sha256 "0ee14b32807e6aa2d42a0f70551f2e51c1dfc829e52240fa168c9d3210b1cf94"
     end
 
     on_intel do
-      url "https://github.com/liuchong/femacs/releases/download/v0.0.2/femacs-v0.0.2-x86_64-apple-darwin.tar.gz"
-      sha256 "1b9e2b4b91a47cfde0befaddb857dc7b5c57c2ca8ccaa1a815fc0677564018ec"
+      url "https://github.com/liuchong/femacs/releases/download/v0.0.3/femacs-v0.0.3-x86_64-apple-darwin.tar.gz"
+      sha256 "2195c325bb79a33edb20102a9d6e5518f4d02f4c03691e83f83ba32f22599df0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/liuchong/femacs/releases/download/v0.0.2/femacs-v0.0.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "96d775594d9de3adc77083c5384c96b38e6d4d51251d0aa9b91b1b0b8ef89fa5"
+      url "https://github.com/liuchong/femacs/releases/download/v0.0.3/femacs-v0.0.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8d0581e0f9daad988ae31d8076371000058cca65b244ab99cb1aee4485ac0444"
     end
 
     on_intel do
-      url "https://github.com/liuchong/femacs/releases/download/v0.0.2/femacs-v0.0.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a25d36e97993b33aacdd1ec7e474f58fd969736d7e46ab33e61d9239d5523ae4"
+      url "https://github.com/liuchong/femacs/releases/download/v0.0.3/femacs-v0.0.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0a6867380eb998e35bc8c34ae72b7405c54ae74fbec600f4e780ed86492e2bce"
     end
   end
 
@@ -35,6 +35,7 @@ class Femacs < Formula
   test do
     assert_predicate bin/"femacs", :executable?
     assert_predicate bin/"fe", :executable?
-    assert_match(/Usage: fe|requires macOS|Fe\.app|Femacs\.app/, shell_output("#{bin}/fe --help 2>&1", 0))
+    output = IO.popen([bin/"fe", "--help"], err: [:child, :out], &:read)
+    assert_match(/Usage: fe|requires macOS|Fe\.app|Femacs\.app/, output)
   end
 end
