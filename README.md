@@ -1,10 +1,10 @@
 # homebrew-tap
 
-Personal Homebrew Tap for FEmacs and related CLI tools.
+Official Homebrew Tap for FEmacs and related CLI tools.
 
 ## Formulas
 
-### `elisp` (`v0.0.1`)
+### `elisp` (`v0.0.3`)
 
 Standalone, zero-C-dependency, No-GIL Elisp-compatible CLI and interactive REPL (`elisp eval '(+ 20 22)'`):
 
@@ -12,7 +12,7 @@ Standalone, zero-C-dependency, No-GIL Elisp-compatible CLI and interactive REPL 
 brew install femacs/tap/elisp
 ```
 
-### `femacs` (`v0.0.1`)
+### `femacs` (`v0.0.3`)
 
 macOS Fe editor CLI launchers (`femacs` and `fe`; requires a built/installed `Fe.app` or `Femacs.app`):
 
@@ -23,7 +23,7 @@ brew install femacs/tap/femacs
 Or add the tap once and install either package:
 
 ```sh
-brew tap liuchong/tap
+brew tap femacs/tap
 brew install elisp
 brew install femacs
 ```
