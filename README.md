@@ -4,7 +4,7 @@ Official Homebrew Tap for FEmacs and related CLI tools.
 
 ## Formulas
 
-### `elisp` (`v0.0.3`)
+### `elisp` (`v0.0.4`)
 
 Standalone, zero-C-dependency, No-GIL Elisp-compatible CLI and interactive REPL (`elisp eval '(+ 20 22)'`):
 
@@ -12,7 +12,7 @@ Standalone, zero-C-dependency, No-GIL Elisp-compatible CLI and interactive REPL 
 brew install femacs/tap/elisp
 ```
 
-### `femacs` (`v0.0.3`)
+### `femacs` (`v0.0.4`)
 
 macOS Fe editor CLI launchers (`femacs` and `fe`; requires a built/installed `Fe.app` or `Femacs.app`):
 
